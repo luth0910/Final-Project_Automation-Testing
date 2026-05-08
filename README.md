@@ -10,7 +10,7 @@ Proyek automation testing untuk website OrangeHRM Demo menggunakan **Cypress** d
 orangehrm-automation/
 ├── cypress/
 │   ├── e2e/
-│   │   ├── login.cy.js                 # 7 test cases Login
+│   │   ├── login.cy.js                 # 13 test cases Login
 │   │   ├── forgot-password.cy.js       # 8 test cases Forgot Password
 │   │   └── dashboard-directory.cy.js   # 9 test cases Dashboard & Directory
 │   ├── pages/
@@ -27,14 +27,14 @@ orangehrm-automation/
 
 ---
 
-## 🧪 Total Test Cases: 24
+## 🧪 Total Test Cases: 30
 
 | Fitur | File | Jumlah TC |
 |-------|------|-----------|
-| Login | login.cy.js | 7 |
+| Login | login.cy.js | 13 |
 | Forgot Password | forgot-password.cy.js | 8 |
 | Dashboard & Directory | dashboard-directory.cy.js | 9 |
-| **TOTAL** | | **24** |
+| **TOTAL** | | **30** |
 
 ---
 
